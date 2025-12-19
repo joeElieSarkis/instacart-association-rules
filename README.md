@@ -1,22 +1,23 @@
-# Instacart Market Basket Analysis (Association Rules)
+# Instacart Association Rules (Apriori vs FP-Growth)
 
-This project applies **association rules mining** to the Instacart Online Grocery Basket dataset and compares
-two algorithms: **Apriori** vs **FP-Growth**.
+This project mines association rules from real grocery orders (Instacart dataset) to discover products that are frequently bought together.
+I compare **Apriori** and **FP-Growth** in terms of runtime and the rules they produce.
 
 ## Dataset
-Kaggle: "InstaCart Online Grocery Basket Analysis Dataset" (yasserh)
+Kaggle dataset (yasserh): https://www.kaggle.com/datasets/yasserh/instacart-online-grocery-basket-analysis-dataset
 
-## Highlights
-- End-to-end data mining pipeline (EDA → preprocessing → transformation → mining → evaluation)
-- Feature selection by frequency filtering to reduce noise and runtime
-- Rule evaluation using support, confidence, and lift
-- Runtime + output comparison across algorithms
-- Ethical considerations
+The dataset files are **not included** in this repo because they exceed GitHub’s size limits.
+To run the notebook, download the dataset from Kaggle and place the CSV files in a folder named `data/`.
+
+Expected files inside `data/`:
+- orders.csv
+- order_products__prior.csv
+- products.csv
+- aisles.csv
+- departments.csv
 
 ## How to run
-1. Put the dataset CSVs inside `data/`
-2. Open `project.ipynb`
-3. Run cells top-to-bottom
+Open `project.ipynb` and run the cells from top to bottom.
 
-## Tech
-Python, pandas, scikit-learn, mlxtend, Jupyter Notebook
+## Tools
+Python, pandas, scikit-learn, mlxtend
