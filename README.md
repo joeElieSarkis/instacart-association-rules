@@ -1,7 +1,7 @@
 # Instacart Association Rules (Apriori vs FP-Growth)
 
 This project mines association rules from real grocery orders (Instacart dataset) to discover products that are frequently bought together.
-I compare **Apriori** and **FP-Growth** in terms of runtime and the rules they produce.
+It compares **Apriori** and **FP-Growth** in terms of runtime and the rules they produce.
 
 ## Dataset
 Kaggle dataset (yasserh): https://www.kaggle.com/datasets/yasserh/instacart-online-grocery-basket-analysis-dataset
@@ -17,7 +17,7 @@ Expected files inside `data/`:
 - departments.csv
 
 ## How to run
-Open `project.ipynb` and run the cells from top to bottom.
+Open `project.ipynb` and run the cells top-to-bottom.
 
 ## Tools
 Python, pandas, scikit-learn, mlxtend
